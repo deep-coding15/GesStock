@@ -2,8 +2,10 @@ import {Block} from './Block'
 import { UserAvatar } from './UserAvatar'; 
 import { FooterLeft } from './FooterLeft';
 import { Logo } from './Logo';
+import { NavMenu } from './NavMenu';
 
-export function BlockLeft({ backgroundColor }) {
+export function BlockLeft({ name, role, menuItems, backgroundColor }) {
+
   return (
     <div style={{
       backgroundColor: backgroundColor,
@@ -13,9 +15,9 @@ export function BlockLeft({ backgroundColor }) {
       alignItems: "center"
     }}>
       <Block value={<Logo />} backgroundColor={backgroundColor} />
-      <UserAvatar name="Solia" role="admin" />
+      <UserAvatar name={name} role={role} />
+      <NavMenu menuItems={menuItems}/>
       <FooterLeft />
     </div>
-
   );
 }

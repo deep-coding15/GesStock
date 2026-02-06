@@ -24,7 +24,7 @@ export function UserAvatar({ name, role }) {
       }}>
         <span style={{
           fontWeight: "bold",
-          fontSize: "1rem",
+          fontSize: "1.3rem",
           color: "#333",
           lineHeight: "1.2"
         }}>
