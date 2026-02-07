@@ -1,14 +1,15 @@
 import './App.css'
-import { Admin } from './layouts/pages/Admin';
-import { Caissier } from './layouts/pages/Caissier';
-import { Gerant } from './layouts/pages/Gerant';
-
+import { AdminLayout } from './layouts/layout/AdminLayout';
+import { CaissierLayout } from './layouts/pages/CaissierLayout';
+import { GerantLayout
+  
+ } from './layouts/pages/GerantLayout';
 function App() {
  
   return (
     <>
-      {/* <Admin /> */}
-      <Gerant />
+      <AdminLayout />
+      {/* <Gerant /> */}
       {/* <Caissier /> */}
     </>
   )

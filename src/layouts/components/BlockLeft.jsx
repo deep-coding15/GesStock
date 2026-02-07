@@ -8,6 +8,9 @@ export function BlockLeft({ name, role, menuItems, backgroundColor }) {
 
   return (
     <div style={{
+      position: "fixed",
+      width: "15%",
+      zIndex: 100,
       backgroundColor: backgroundColor,
       height: "100vh",
       display: "flex",
